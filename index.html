@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Kafeterija Hlad</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#0f0f0f;
+    color:white;
+}
+
+nav{
+    position:fixed;
+    top:0;
+    width:100%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 8%;
+    background:rgba(0,0,0,0.6);
+    backdrop-filter:blur(10px);
+    z-index:1000;
+}
+
+nav h1{
+    color:#d4a017;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:20px;
+}
+
+header{
+    height:100vh;
+    background:
+    linear-gradient(rgba(0,0,0,0.7),rgba(0,0,0,0.7)),
+    url('https://images.unsplash.com/photo-1509042239860-f550ce710b93?q=80&w=1974&auto=format&fit=crop');
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    padding:20px;
+}
+
+.hero h2{
+    font-size:60px;
+    color:#fff;
+}
+
+.hero p{
+    max-width:700px;
+    margin:auto;
+    color:#ccc;
+    margin-top:15px;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:25px;
+    padding:12px 30px;
+    background:#d4a017;
+    color:black;
+    border-radius:30px;
+    text-decoration:none;
+    font-weight:600;
+}
+
+section{
+    padding:90px 10%;
+}
+
+.section-title{
+    font-size:40px;
+    color:#d4a017;
+    margin-bottom:30px;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:#1a1a1a;
+    padding:20px;
+    border-radius:15px;
+}
+
+.card h3{
+    color:#d4a017;
+    margin-bottom:10px;
+}
+
+.card p{
+    color:#ccc;
+    font-size:14px;
+    line-height:1.6;
+}
+
+.review{
+    background:#1a1a1a;
+    padding:20px;
+    border-radius:15px;
+}
+
+.review h4{
+    color:#d4a017;
+}
+
+.review p{
+    color:#ccc;
+    margin-top:10px;
+}
+
+.contact{
+    background:#1a1a1a;
+    padding:30px;
+    border-radius:20px;
+    text-align:center;
+}
+
+footer{
+    text-align:center;
+    padding:30px;
+    color:#777;
+    border-top:1px solid #222;
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+<h1>HLAD</h1>
+<div>
+<a href="#about">O nama</a>
+<a href="#menu">Meni</a>
+<a href="#reviews">Recenzije</a>
+<a href="#info">Info</a>
+<a href="#contact">Kontakt</a>
+</div>
+</nav>
+
+<header>
+<div class="hero">
+<h2>Kafeterija Hlad</h2>
+<p>Moderna kafeterija na Vračaru – kafa, čaj, sendviči i opušten boemski ambijent.</p>
+<a class="btn" href="#about">Istraži</a>
+</div>
+</header>
+
+<section id="about">
+<h2 class="section-title">O Nama</h2>
+<p style="color:#ccc;max-width:800px;line-height:1.8;">
+Kafeterija Hlad se nalazi u Sime Igumanova 18 u Beogradu. Poznata je po boemskom stilu, prijatnoj atmosferi i kvalitetnoj kafi. Idealna je za opuštanje, druženje i rad.
+</p>
+</section>
+
+<section id="menu">
+<h2 class="section-title">Istaknuto na meniju</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>Coffee</h3>
+<p>Espresso, cappuccino, latte i specijalne kafe.</p>
+</div>
+
+<div class="card">
+<h3>Tea</h3>
+<p>Razni biljni i klasični čajevi.</p>
+</div>
+
+<div class="card">
+<h3>Domaća kafa</h3>
+<p>Tradicionalna srpska kafa.</p>
+</div>
+
+<div class="card">
+<h3>Tart sa makom i belom čokoladom</h3>
+<p>Slatki specijalitet kuće.</p>
+</div>
+
+<div class="card">
+<h3>Čaj</h3>
+<p>Topli i hladni čajevi.</p>
+</div>
+
+</div>
+</section>
+
+<section id="reviews">
+<h2 class="section-title">Recenzije</h2>
+
+<div class="cards">
+
+<div class="review">
+<h4>Dale Deus</h4>
+<p>“Samo keš plaćanje, ali odličan sendvič!”</p>
+</div>
+
+<div class="review">
+<h4>Aleks Popović</h4>
+<p>“Boemski stil i odlična lokacija.”</p>
+</div>
+
+<div class="review">
+<h4>Marko Radulović</h4>
+<p>“Prijatan ambijent za piće i hranu.”</p>
+</div>
+
+<div class="review">
+<h4>Maja Aran</h4>
+<p>“Miran lokal, idealan za opuštanje i decu.”</p>
+</div>
+
+</div>
+</section>
+
+<section id="info">
+<h2 class="section-title">Informacije</h2>
+
+<div class="cards">
+
+<div class="card"><h3>Usluge</h3><p>Spoljašnje sedenje • Unutrašnje sedenje • Dostava</p></div>
+<div class="card"><h3>Atmosfera</h3><p>Opuštena • Udobna • Mirna</p></div>
+<div class="card"><h3>Ponuda</h3><p>Kafa • Čaj • Alkohol • Hrana</p></div>
+<div class="card"><h3>Parking</h3><p>Besplatan parking u blizini</p></div>
+<div class="card"><h3>Ljubimci</h3><p>Dozvoljeni psi</p></div>
+<div class="card"><h3>Plaćanje</h3><p>Samo keš</p></div>
+
+</div>
+</section>
+
+<section id="contact">
+<h2 class="section-title">Kontakt</h2>
+
+<div class="contact">
+
+<p>📍 Sime Igumanova 18, Beograd</p>
+<p>📞 066 438721</p>
+<p>🕒 07:30 – 23:00</p>
+<p>💰 500–1000 RSD</p>
+
+<a class="btn" href="tel:066438721">Pozovi</a>
+
+<br><br>
+
+<a class="btn" target="_blank"
+href="https://www.instagram.com/kafeterija__hlad/">
+Instagram
+</a>
+
+</div>
+</section>
+
+<footer>
+© 2026 Kafeterija Hlad • Demo sajt
+</footer>
+
+</body>
+</html>
